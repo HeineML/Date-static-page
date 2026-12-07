@@ -32,6 +32,21 @@ textarea{resize:vertical;min-height:84px;margin:0 0 14px}
 .send{display:block;width:100%;text-align:center;text-decoration:none;font:inherit;font-weight:700;background:var(--accent);color:var(--accent-ink);border:0;border-radius:14px;padding:15px;cursor:pointer}
 .send[aria-disabled="true"]{opacity:.4;pointer-events:none}
 .sum{white-space:pre-line;color:var(--muted);margin:0 0 12px}
+input[type=time]{
+  display:block;
+  -webkit-appearance:none;
+  appearance:none;
+  width:100%;
+  min-width:0;
+  max-width:100%;
+  min-height:50px;
+  text-align:center;
+  margin:10px 0 0;
+}
+input[type=time]::-webkit-date-and-time-value{
+  text-align:center;
+  margin:0 auto;
+}
 </style>
 </head>
 <body>
