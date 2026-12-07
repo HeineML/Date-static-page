@@ -62,7 +62,8 @@ input[type=time]::-webkit-date-and-time-value{
 <input type="text" id="other" class="hidden" placeholder="Skriv ditt forslag her…" autocomplete="off"></section>
 
 <section class="card hidden" id="actCard"><h2>Ka vil du gjøre?</h2>
-<div class="opts" id="act"></div></section>
+<div class="opts" id="act"></div>
+<input type="text" id="actOther" class="hidden" placeholder="Skriv ditt forslag her…" autocomplete="off"></section>
 
 <section class="card"><h2>Når skal vi starte?</h2>
 <input type="time" id="time" value="18:00"></section>
@@ -76,7 +77,7 @@ input[type=time]::-webkit-date-and-time-value{
 var PHONE = ""; // <-- legg inn telefonnummer her, f.eks. "+4799999999"
 var MODES = [["eat","🍽️ Ut og spise"],["act","🎯 Finne på noe"],["both","✨ Begge deler"]];
 var FOODS = [["taco","🌮 Taco på La Taqueria"],["pizza","🍕 Digg pizza"],["asia","🍜 Asiatisk"],["other","💭 Annet"]];
-var ACTS = [["Dart","🎯 Dart"],["Biljard","🎱 Biljard"],["Minigolf","⛳ Minigolf"],["Shuffleboard","🥌 Shuffleboard"]];
+var ACTS = [["Dart","🎯 Dart"],["Biljard","🎱 Biljard"],["Minigolf","⛳ Minigolf"],["Shuffleboard","🥌 Shuffleboard"],["other","💭 Annet"]];
 var FOODTXT = {taco:"taco på La Taqueria",pizza:"pizza på Digg",asia:"asiatisk"};
 var S = {mode:null, food:null, act:null};
 function $(i){return document.getElementById(i)}
@@ -98,10 +99,12 @@ function update(){
   $("foodCard").classList.toggle("hidden",!wantFood);
   $("actCard").classList.toggle("hidden",!wantAct);
   $("other").classList.toggle("hidden",!(wantFood && S.food==="other"));
+  $("actOther").classList.toggle("hidden",!(wantAct && S.act==="other"));
+var actTxt = S.act==="other" ? $("actOther").value.trim() : S.act;
   var foodTxt = S.food==="other" ? $("other").value.trim() : FOODTXT[S.food];
   var ok = !!S.mode && !!fmtTime();
-  if(wantFood && !foodTxt) ok=false;
-  if(wantAct && !S.act) ok=false;
+  if(wantAct && !actTxt) ok=false;
+  if(wantAct && actTxt) parts.push("Aktivitet: "+actTxt);
   var parts=[];
   if(wantFood && foodTxt) parts.push("Mat: "+foodTxt);
   if(wantAct && S.act) parts.push("Aktivitet: "+S.act);
