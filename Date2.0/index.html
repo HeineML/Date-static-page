@@ -8,47 +8,50 @@
 <meta property="og:title" content="Ka vil du finna på, skinny?">
 <meta property="og:description" content="Torsdag 10. desember. Du bestemmer 💕">
 <meta name="twitter:title" content="Ka vil du finna på, skinny?">
+
 <style>
-:root{--bg:#fff1f4;--card:#fff;--ink:#3a1d2a;--muted:#8a6372;--accent:#e8557f;--accent-ink:#fff;--line:#f3cfda;--sel:#ffe0e9;color-scheme:light}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#241119;--card:#33192380;--ink:#ffe9ef;--muted:#d4a3b3;--accent:#ff7aa0;--accent-ink:#2a0f19;--line:#5a2c3d;--sel:#53263a;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#241119;--card:#33192380;--ink:#ffe9ef;--muted:#d4a3b3;--accent:#ff7aa0;--accent-ink:#2a0f19;--line:#5a2c3d;--sel:#53263a;color-scheme:dark}
-:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-*{box-sizing:inherit}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.4}
-main{max-width:480px;margin:0 auto;padding:28px 18px 48px}
-h1{font-size:1.9rem;margin:0 0 6px;text-align:center}
-.sub{text-align:center;color:var(--muted);margin:0 0 24px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:16px}
-.card h2{font-size:1.05rem;margin:0 0 12px}
-.opts{display:grid;gap:10px}
-.opt{font:inherit;color:inherit;text-align:left;background:transparent;border:2px solid var(--line);border-radius:14px;padding:13px 14px;cursor:pointer}
-.opt[aria-pressed="true"]{border-color:var(--accent);background:var(--sel);font-weight:600}
-input[type=text],input[type=time],textarea{width:100%;font:inherit;color:var(--ink);background:transparent;border:2px solid var(--line);border-radius:12px;padding:12px;margin-top:10px}
-input:focus,textarea:focus{outline:none;border-color:var(--accent)}
-textarea{resize:vertical;min-height:84px;margin:0 0 14px}
-.conf{position:fixed;top:-12px;width:10px;height:14px;border-radius:2px;pointer-events:none;z-index:99;animation:fall 2.4s ease-in forwards}
-@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:.9}}
-.hidden{display:none}
-.send{display:block;width:100%;text-align:center;text-decoration:none;font:inherit;font-weight:700;background:var(--accent);color:var(--accent-ink);border:0;border-radius:14px;padding:15px;cursor:pointer}
-.send[aria-disabled="true"]{opacity:.4;pointer-events:none}
-.sum{white-space:pre-line;color:var(--muted);margin:0 0 12px}
-input[type=time]{
-  display:block;
-  -webkit-appearance:none;
-  appearance:none;
-  width:100%;
-  min-width:0;
-  max-width:100%;
-  min-height:50px;
-  text-align:center;
-  margin:10px 0 0;
-}
-input[type=time]::-webkit-date-and-time-value{
-  text-align:center;
-  margin:0 auto;
-}
+  :root{--bg:#fff1f4;--card:#fff;--ink:#3a1d2a;--muted:#8a6372;--accent:#e8557f;--accent-ink:#fff;--line:#f3cfda;--sel:#ffe0e9;color-scheme:light}
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#241119;--card:#33192380;--ink:#ffe9ef;--muted:#d4a3b3;--accent:#ff7aa0;--accent-ink:#2a0f19;--line:#5a2c3d;--sel:#53263a;color-scheme:dark}}
+  :root[data-theme="dark"]{--bg:#241119;--card:#33192380;--ink:#ffe9ef;--muted:#d4a3b3;--accent:#ff7aa0;--accent-ink:#2a0f19;--line:#5a2c3d;--sel:#53263a;color-scheme:dark}
+  :root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+  *{box-sizing:inherit}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.4}
+  main{max-width:480px;margin:0 auto;padding:28px 18px 48px}
+  h1{font-size:1.9rem;margin:0 0 6px;text-align:center}
+  .sub{text-align:center;color:var(--muted);margin:0 0 24px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:16px}
+  .card h2{font-size:1.05rem;margin:0 0 12px}
+  .opts{display:grid;gap:10px}
+  .opt{font:inherit;color:inherit;text-align:left;background:transparent;border:2px solid var(--line);border-radius:14px;padding:13px 14px;cursor:pointer}
+  .opt[aria-pressed="true"]{border-color:var(--accent);background:var(--sel);font-weight:600}
+  input[type=text],input[type=time],textarea{width:100%;font:inherit;color:var(--ink);background:transparent;border:2px solid var(--line);border-radius:12px;padding:12px;margin-top:10px}
+  input:focus,textarea:focus{outline:none;border-color:var(--accent)}
+  textarea{resize:vertical;min-height:84px;margin:0 0 14px}
+  .conf{position:fixed;top:-12px;width:10px;height:14px;border-radius:2px;pointer-events:none;z-index:99;animation:fall 2.4s ease-in forwards}
+  @keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:.9}}
+  .hidden{display:none}
+  .send{display:block;width:100%;text-align:center;text-decoration:none;font:inherit;font-weight:700;background:var(--accent);color:var(--accent-ink);border:0;border-radius:14px;padding:15px;cursor:pointer}
+  .send[aria-disabled="true"]{opacity:.4;pointer-events:none}
+  .sum{white-space:pre-line;color:var(--muted);margin:0 0 12px}
+  input[type=time]{
+    display:block;
+    -webkit-appearance:none;
+    appearance:none;
+    width:100%;
+    min-width:0;
+    max-width:100%;
+    min-height:50px;
+    text-align:center;
+    margin:10px 0 0;
+  }
+  input[type=time]::-webkit-date-and-time-value{
+    text-align:center;
+    margin:0 auto;
+  }
+  .warn{margin:10px 0 0;color:var(--accent);font-weight:600}
 </style>
 </head>
+
 <body>
 <main>
 <h1>Ka vil du finna på, skinny? 💕</h1>
@@ -68,74 +71,91 @@ input[type=time]::-webkit-date-and-time-value{
 <section class="card"><h2>Når skal vi starte?</h2>
 <input type="time" id="time" value="18:00"></section>
 
+<section class="card"><h2>Hvem skal betale?</h2>
+<div class="opts" id="pay"></div>
+<p class="warn hidden" id="payNo">Dette valget er dessverre ikke mulig 🙅‍♀️</p>
+<div id="bestBox" class="hidden">
+<p class="sum" style="margin:12px 0 0">Først må du si hvem som er best:</p>
+<input type="text" id="best" placeholder="Skriv navnet her…" autocomplete="off">
+</div>
+<p class="warn hidden" id="payOk">Heine betaler, as he should 😎</p></section>
+
 <section class="card"><h2>Gi heine beskjed om hva du vil finne på</h2>
 <textarea id="note" placeholder="En hilsen eller et ønske til slutt (valgfritt)…"></textarea>
 <p class="sum" id="sum"></p>
 <a class="send" id="send" aria-disabled="true" href="#">Send svar på SMS 💌</a></section>
 </main>
 <script>
-var PHONE = ""; // <-- legg inn telefonnummer her, f.eks. "+4799999999"
-var MODES = [["eat","🍽️ Ut og spise"],["act","🎯 Finne på noe"],["both","✨ Begge deler"]];
-var FOODS = [["taco","🌮 Taco på La Taqueria"],["pizza","🍕 Digg pizza"],["asia","🍜 Asiatisk"],["other","💭 Annet"]];
-var ACTS = [["Dart","🎯 Dart"],["Biljard","🎱 Biljard"],["Minigolf","⛳ Minigolf"],["Shuffleboard","🥌 Shuffleboard"],["other","💭 Annet"]];
-var FOODTXT = {taco:"taco på La Taqueria",pizza:"pizza på Digg",asia:"asiatisk"};
-var S = {mode:null, food:null, act:null};
-function $(i){return document.getElementById(i)}
-function build(id, list, key){
-  var box=$(id); box.innerHTML="";
-  list.forEach(function(o){
-    var b=document.createElement("button");
-    b.type="button"; b.className="opt"; b.textContent=o[1];
-    b.setAttribute("aria-pressed", S[key]===o[0]);
-    b.onclick=function(){S[key]=o[0]; update();};
-    box.appendChild(b);
-  });
-}
-function fmtTime(){ return $("time").value || ""; }
-function update(){
-  build("mode",MODES,"mode"); build("food",FOODS,"food"); build("act",ACTS,"act");
-  var wantFood = S.mode==="eat"||S.mode==="both";
-  var wantAct = S.mode==="act"||S.mode==="both";
-  $("foodCard").classList.toggle("hidden",!wantFood);
-  $("actCard").classList.toggle("hidden",!wantAct);
-  $("other").classList.toggle("hidden",!(wantFood && S.food==="other"));
-  $("actOther").classList.toggle("hidden",!(wantAct && S.act==="other"));
-var actTxt = S.act==="other" ? $("actOther").value.trim() : S.act;
-  var foodTxt = S.food==="other" ? $("other").value.trim() : FOODTXT[S.food];
-  var ok = !!S.mode && !!fmtTime();
-  if(wantAct && !actTxt) ok=false;
-  if(wantAct && actTxt) parts.push("Aktivitet: "+actTxt);
-  var parts=[];
-  if(wantFood && foodTxt) parts.push("Mat: "+foodTxt);
-  if(wantAct && S.act) parts.push("Aktivitet: "+S.act);
-  parts.push("Torsdag 10. desember kl. "+fmtTime());
-  $("sum").textContent = S.mode ? parts.join("\n") : "Velg noe først 💕";
-  var note = $("note").value.trim();
-  var msg = "Hei! Jeg har bestemt meg 💕\n"+parts.join("\n")+(note ? "\n\n"+note : "");
-  var a=$("send");
-  a.setAttribute("aria-disabled", ok?"false":"true");
-  a.href = ok ? "sms:"+PHONE+"?&body="+encodeURIComponent(msg) : "#";
-}
-$("time").addEventListener("input",update);
-$("other").addEventListener("input",update);
-$("note").addEventListener("input",update);
-function confetti(){
-  var cols=["#e8557f","#ff9eb8","#ffd166","#8ecae6","#b8e0a8","#c9a7ff"];
-  for(var i=0;i<45;i++){
-    var d=document.createElement("div");
-    d.className="conf";
-    d.style.left=Math.random()*100+"vw";
-    d.style.background=cols[i%cols.length];
-    d.style.animationDelay=(Math.random()*0.6)+"s";
-    d.style.animationDuration=(1.8+Math.random()*1.4)+"s";
-    document.body.appendChild(d);
-    setTimeout(function(el){el.remove()},4200,d);
+  var PHONE = ""; // <-- legg inn telefonnummer her, f.eks. "+4799999999"
+  var MODES = [["eat","🍽️ Ut og spise"],["act","🎯 Finne på noe"],["both","✨ Begge deler"]];
+  var FOODS = [["taco","🌮 Taco på La Taqueria"],["pizza","🍕 Digg pizza"],["asia","🍜 Asiatisk"],["other","💭 Annet"]];
+  var PAY = [["linnea","Linnea"],["heine","Heine"]];
+  var ACTS = [["Dart","🎯 Dart"],["Biljard","🎱 Biljard"],["Minigolf","⛳ Minigolf"],["Shuffleboard","🥌 Shuffleboard"],["other","💭 Annet"]];
+  var FOODTXT = {taco:"taco på La Taqueria",pizza:"pizza på Digg",asia:"asiatisk"};
+  var S = {mode:null, food:null, act:null};
+  function $(i){return document.getElementById(i)}
+  function build(id, list, key){
+    var box=$(id); box.innerHTML="";
+      list.forEach(function(o){
+        var b=document.createElement("button");
+        b.type="button"; b.className="opt"; b.textContent=o[1];
+        b.setAttribute("aria-pressed", S[key]===o[0]);
+        b.onclick=function(){S[key]=o[0]; update();};
+        box.appendChild(b);
+    });
   }
-}
-$("send").addEventListener("click",function(){
-  if(this.getAttribute("aria-disabled")!=="true") confetti();
-});
-update();
+  function fmtTime(){ return $("time").value || ""; }
+  function update(){
+    build("mode",MODES,"mode"); build("food",FOODS,"food"); build("act",ACTS,"act"); build("pay",PAY,"pay");
+    var wantFood = S.mode==="eat"||S.mode==="both";
+    var wantAct = S.mode==="act"||S.mode==="both";
+    $("foodCard").classList.toggle("hidden",!wantFood);
+    $("actCard").classList.toggle("hidden",!wantAct);
+    $("other").classList.toggle("hidden",!(wantFood && S.food==="other"));
+    $("actOther").classList.toggle("hidden",!(wantAct && S.act==="other"));
+  var actTxt = S.act==="other" ? $("actOther").value.trim() : S.act;
+    var foodTxt = S.food==="other" ? $("other").value.trim() : FOODTXT[S.food];
+    var ok = !!S.mode && !!fmtTime();
+    if(wantAct && !actTxt) ok=false;
+    var bestOk = $("best").value.trim().toLowerCase()==="heine";
+    var payDone = S.pay==="heine" && bestOk;
+    $("payNo").classList.toggle("hidden", S.pay!=="linnea");
+    $("bestBox").classList.toggle("hidden", S.pay!=="heine");
+    $("payOk").classList.toggle("hidden", !payDone);
+    if(!payDone) ok=false;
+    if(wantAct && actTxt) parts.push("Aktivitet: "+actTxt);
+    var parts=[];
+    if(wantFood && foodTxt) parts.push("Mat: "+foodTxt);
+    if(wantAct && S.act) parts.push("Aktivitet: "+S.act);
+    parts.push("Torsdag 10. desember kl. "+fmtTime());
+    $("sum").textContent = S.mode ? parts.join("\n") : "Velg noe først 💕";
+    var note = $("note").value.trim();
+    var msg = "Hei! Jeg har bestemt meg 💕\n"+parts.join("\n")+(note ? "\n\n"+note : "");
+    var a=$("send");
+    a.setAttribute("aria-disabled", ok?"false":"true");
+    a.href = ok ? "sms:"+PHONE+"?&body="+encodeURIComponent(msg) : "#";
+  }
+  $("time").addEventListener("input",update);
+  $("other").addEventListener("input",update);
+  $("note").addEventListener("input",update);
+  $("best").addEventListener("input",update);
+  function confetti(){
+    var cols=["#e8557f","#ff9eb8","#ffd166","#8ecae6","#b8e0a8","#c9a7ff"];
+    for(var i=0;i<45;i++){
+      var d=document.createElement("div");
+      d.className="conf";
+      d.style.left=Math.random()*100+"vw";
+      d.style.background=cols[i%cols.length];
+      d.style.animationDelay=(Math.random()*0.6)+"s";
+      d.style.animationDuration=(1.8+Math.random()*1.4)+"s";
+      document.body.appendChild(d);
+      setTimeout(function(el){el.remove()},4200,d);
+    }
+  }
+  $("send").addEventListener("click",function(){
+    if(this.getAttribute("aria-disabled")!=="true") confetti();
+  });
+  update();
 </script>
 </body>
 </html>
